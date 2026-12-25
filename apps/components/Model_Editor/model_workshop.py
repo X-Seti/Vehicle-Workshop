@@ -174,7 +174,7 @@ class ModelWorkshop(ModelWindowMixin, ModelSetupUIMixin, ModelCoreLogicMixin, Mo
         install_edge_cursor_reset()                      # resize arrow never sticks
         self.setWindowTitle(App_name)
         try:
-            self.setWindowIcon(SVGIconFactory.model_workshop_icon(32, '#4a9fd4'))
+            self.setWindowIcon(SVGIconFactory.model_app_icon(32))
         except Exception:
             pass
         self.icon_factory = SVGIconFactory()

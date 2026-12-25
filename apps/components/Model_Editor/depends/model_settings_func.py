@@ -462,7 +462,7 @@ class ModelSettingsMixin: #vers 1
         if hasattr(self, 'title_font'):
             # Find all title labels
             for label in self.findChildren(QLabel):
-                if label.objectName() == "title_label" or "🗺️" in label.text():
+                if label.objectName() == "title_label":
                     label.setFont(self.title_font)
 
 

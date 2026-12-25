@@ -1,4 +1,4 @@
-#this belongs in apps/components/Model_Editor/depends/model_viewport_func.py - Version: 8
+#this belongs in apps/components/Model_Editor/depends/model_viewport_func.py - Version: 7
 # X-Seti - October 12 2026 - IMG Factory 1.6 - Model Workshop viewport
 
 """

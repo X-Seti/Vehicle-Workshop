@@ -1,4 +1,4 @@
-#this belongs in apps/components/Model_Editor/depends/model_edit_func.py - Version: 13
+#this belongs in apps/components/Model_Editor/depends/model_edit_func.py - Version: 12
 # X-Seti - October 12 2026 - IMG Factory 1.6 - Model Workshop editing
 
 """

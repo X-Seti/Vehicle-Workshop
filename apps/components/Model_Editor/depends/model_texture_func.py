@@ -1,4 +1,4 @@
-#this belongs in apps/components/Model_Editor/depends/model_texture_func.py - Version: 6
+#this belongs in apps/components/Model_Editor/depends/model_texture_func.py - Version: 5
 # X-Seti - October 12 2026 - IMG Factory 1.6 - Model Workshop textures
 
 """

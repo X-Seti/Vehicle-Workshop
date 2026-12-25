@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-#this belongs in apps/components/Handling_Editor/handling_editor.py - Version: 11
+#this belongs in apps/components/Handling_Editor/handling_editor.py - Version: 12
 # X-Seti - May08 2026 - Img Factory 1.6 - Vehicle Handling Editor
 
 """
@@ -53,6 +53,7 @@ from PyQt6.QtWidgets import (
 from PyQt6.QtCore import Qt, pyqtSignal
 from PyQt6.QtGui import QColor, QFont
 
+from apps.methods.statusbar_func import register_statusbar
 from apps.components.Handling_Editor.depends.diffcode import GUIWorkshop
 
 
@@ -152,7 +153,7 @@ from apps.methods.ribbon_dialog import RibbonIconsMixin
 #                                                                              
 
 App_release      = 1                              # raise by hand for each release
-App_file_version = 11                             # must match Version: N at the top (tests/test_app_build.py)
+App_file_version = 12                             # must match Version: N at the top (tests/test_app_build.py)
 App_build        = f"{App_release}.{App_file_version}"   # e.g. 1.N
 Build            = f"Build {App_build}"
 
@@ -196,9 +197,9 @@ class HandlingEditor(RibbonIconsMixin, RibbonMixin, GUIWorkshop): #vers 4
         lay.setContentsMargins(4, 4, 4, 4)
         lay.setSpacing(4)
 
-        lbl = QLabel("Vehicles")
+        lbl = QLabel("Handlings Controls")
         lbl.setFont(QFont("Arial", 9, QFont.Weight.Bold))
-        lay.addWidget(lbl)
+        #lay.addWidget(lbl)
 
         self._search_box = QLineEdit()
         self._search_box.setPlaceholderText("Search…")
@@ -335,7 +336,7 @@ class HandlingEditor(RibbonIconsMixin, RibbonMixin, GUIWorkshop): #vers 4
         lay.addWidget(grp)
         return w
 
-    def setup_ui(self): #vers 4
+    def setup_ui(self): #vers 5
         """Titlebar / Vehicles dock | ribbon-wrapped fields | Stats dock / status bar."""
         ml = QVBoxLayout(self)
         ml.setContentsMargins(*self.get_content_margins())
@@ -345,7 +346,7 @@ class HandlingEditor(RibbonIconsMixin, RibbonMixin, GUIWorkshop): #vers 4
         self._build_ribbons()
         self._status_widget = self._create_status_bar()
         ml.addWidget(self._status_widget)
-        self._status_widget.setVisible(self.WS.get("show_statusbar", True))
+        register_statusbar(self, self._status_widget)
 
     def _create_toolbar(self): #vers 2
         """Titlebar keeps Settings / title / Undo / Info / Theme; the file
@@ -439,7 +440,7 @@ class HandlingEditor(RibbonIconsMixin, RibbonMixin, GUIWorkshop): #vers 4
     def _create_centre_panel(self): #vers 3
         """Fields central; vehicle list and stats as docks."""
         return self.ribbon_host(self._dock_layout(self._build_centre_panel(self), [
-            ("Vehicles", self._build_left_panel(self), 180, Qt.DockWidgetArea.LeftDockWidgetArea),
+            ("Vehicles.ide", self._build_left_panel(self), 180, Qt.DockWidgetArea.LeftDockWidgetArea),
             ("Stats", self._build_right_panel(self), 180, Qt.DockWidgetArea.RightDockWidgetArea)]))
 
     def _open_file(self, path=None): #vers 2

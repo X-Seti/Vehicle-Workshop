@@ -1,4 +1,4 @@
-#this belongs in apps/components/Vehicle_Workshop/depends/vehicle_tabs_func.py - Version: 4
+#this belongs in apps/components/Vehicle_Workshop/depends/vehicle_tabs_func.py - Version: 3
 # X-Seti - October 14 2026 - IMG Factory 1.6 - Vehicle Workshop data tabs
 
 """

@@ -1,4 +1,4 @@
-#this belongs in apps/components/Vehicle_Workshop/depends/vehicle_win_func.py - Version: 11
+#this belongs in apps/components/Vehicle_Workshop/depends/vehicle_win_func.py - Version: 10
 # X-Seti - October 28 2026 - IMG Factory 1.6 - Vehicle Workshop window
 
 """
@@ -22,7 +22,7 @@ from PyQt6.QtWidgets import QCheckBox, QGroupBox, QHBoxLayout, QLineEdit, QPushB
 
 App_release      = 2                              # raise by hand for each release
 App_version_file = "components/Vehicle_Workshop/vehicle_workshop.py"   # App_file_version follows this file
-App_file_version = 28                             # must match its Version: N (tests/test_app_build.py)
+App_file_version = 27                             # must match its Version: N (tests/test_app_build.py)
 App_build        = f"{App_release}.{App_file_version}"   # e.g. 2.N
 Build            = f"Build {App_build}"
 

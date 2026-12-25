@@ -1,4 +1,4 @@
-#this belongs in apps/components/Vehicle_Workshop/depends/vehicle_layout_func.py - Version: 10
+#this belongs in apps/components/Vehicle_Workshop/depends/vehicle_layout_func.py - Version: 9
 # X-Seti - November 12 2026 - IMG Factory 1.6 - Vehicle Workshop layout
 
 """
